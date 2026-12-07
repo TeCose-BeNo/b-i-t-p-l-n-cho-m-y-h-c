@@ -4,7 +4,7 @@ Tài liệu này giới thiệu phần **Flow** (quy trình phát triển có h�
 
 ##  Giới thiệu phần Flow
 
-Phần **Flow** xác định bộ quy tắc, mẫu prompt, danh sách kiểm tra và rủi ro nhằm chuẩn hóa cách làm việc với AI, hạn chế lỗi ngầm và đảm bảo mọi kết quả đều có kiểm chứng[cite: 11, 12].
+Phần **Flow** xác định bộ quy tắc, mẫu prompt, danh sách kiểm tra và rủi ro nhằm chuẩn hóa cách làm việc với AI, hạn chế lỗi ngầm và đảm bảo mọi kết quả đều có kiểm chứng
 
 * **Cấu trúc thư mục `flow/`:**
   * `flow.png` (hoặc `flow_with_explanation.png`): Sơ đồ luồng triển khai và giải thích các bước/cổng kiểm soát[cite: 11, 12].
