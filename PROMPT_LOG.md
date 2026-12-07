@@ -1,6 +1,7 @@
-## Nhật ký Prompt Phần A – Flow & Pilot (Huy Tran)
+## Nhật ký Prompt Phần A – Flow & Pilot (Trần Quốc Huy)
 Công cụ dùng cho phiên triển khai là Claude (Sonnet 5.5).
 - [Phần A — Flow & Pilot](flow/prompts.md) — Thiết lập quy trình vibe coding (RULES, checklist, risks) và kiểm thử bộ pilot thống kê cơ bản (8/8 test passed, lưu ý ổn định số học).
+- Tôi là Trần Quốc Huy-080207015032 tôi làm phần Flow
 # Nhật ký hỗ trợ AI
 
 Công cụ dùng trong phiên triển khai là OpenAI Codex (họ GPT‑6). Phiên làm việc không cung cấp mã bản dựng cụ thể của model.
